@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+
+@theme{
+  /* Breakpoints - use specific names */
+  --breakpoint-ssm: 375px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+
+
+
+    --color-Red-500: hsl(356, 100%, 66%);
+    --color-Red-400: hsl(355, 100%, 74%);
+    --color-Blue: hsl(208, 49%, 24%);
+    --color-Gray-600: hsl(207, 13%, 34%);
+    --color-Gray-900: hsl(240, 10%, 16%);
+
+/* Background gradient - intro/CTA mobile nav: */
+    --color-Orange-300: hsl(13, 100%, 72%);
+    --color-Red-550: hsl(353, 100%, 62%);
+
+/* Background gradient - body: */
+    --color-Purple-950: hsl(237, 17%, 21%);
+    --color-Purple-900: hsl(237, 23%, 31%);
+
+    /* fonts */
+--font-overpass-reg: "Overpass-reg", "serif";
+--font-ubuntu-reg: "Ubuntu-reg", "serif";
+
+
+}
+
+
+@font-face {
+    font-family: Overpass-reg;
+    src: url(./assets/fonts/Overpass-Regular.ttf);
+}
+
+@font-face {
+    font-family: Ubuntu-reg;
+    src: url(./assets/fonts/Ubuntu-Regular.ttf);
+}
+
+
